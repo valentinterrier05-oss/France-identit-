@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Identité Numérique</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="phone">
+
+  <div class="header">
+    <h1>Identité Numérique</h1>
+  </div>
+
+  <div class="card">
+
+    <div class="photo-section">
+      <img id="preview" src="https://via.placeholder.com/100" alt="Photo">
+      <input type="file" id="photoInput" accept="image/*">
+    </div>
+
+    <div class="info">
+      <input type="text" id="nom" placeholder="Nom">
+      <input type="text" id="prenom" placeholder="Prénom">
+      <input type="date" id="naissance">
+      <button onclick="saveData()">Enregistrer</button>
+    </div>
+
+  </div>
+
+  <div class="qr-section">
+    <canvas id="qrCanvas"></canvas>
+  </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
